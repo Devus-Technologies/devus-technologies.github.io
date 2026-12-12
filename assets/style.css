@@ -27,6 +27,7 @@ body.js [data-l]{display:none}
 body.js.en [data-l=en],body.js.fr [data-l=fr]{display:block}
 .cards{display:grid;gap:14px;margin:18px 0}
 .card{display:flex;gap:16px;align-items:center;padding:14px;color:var(--ink);text-decoration:none;border:3px solid var(--ink);border-radius:16px;box-shadow:0 4px 0 var(--ink);background:var(--paper)}
+.card>a{flex:none}
 .card img{border-radius:18px;flex:none}
 .card strong{display:block;font-size:1.25rem}
 .card strong a{color:var(--ink);text-decoration:none}
