@@ -76,13 +76,13 @@ body.js.en [data-l=en],body.js.fr [data-l=fr]{display:block}
 body.js.en .card .links[data-l=en],body.js.fr .card .links[data-l=fr]{display:flex}
 .links{display:flex;flex-wrap:wrap;align-items:flex-start;gap:0}
 
-/* Google Play badge: keep a quarter of its height (14 to 16px) clear on every side */
+/* Store badges: same height for all, a quarter of it (14 to 16px) clear on every side, as Google asks */
 .store{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
 .store .btn{margin:4px 0}
-.play{display:inline-block;margin:0 16px 12px 0;line-height:0}
-.play img{display:block;height:56px;width:auto}
-.store .play{margin:4px 0}
-.store .play img{height:64px}
+.badge{display:inline-block;margin:0 16px 16px 0;line-height:0}
+.badge img{display:block;height:56px;width:auto}
+.store .badge{margin:4px 0}
+.store .badge img{height:64px}
 
 footer{padding-top:20px;padding-bottom:28px;color:var(--muted);font-size:.95rem}
 footer p{margin:0;padding-top:20px;border-top:1px solid var(--line)}
