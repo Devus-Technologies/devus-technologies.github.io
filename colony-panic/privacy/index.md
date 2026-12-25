@@ -15,8 +15,10 @@ browsers. Contact: erci.david.anderson@gmail.com
 
 - No ads, no trackers, no usage statistics, no crash reports. We never sell data.
 - You can play solo without any account. Solo games and settings stay on your device.
-- The first time you use an online feature (online game, shop), the game creates an
-  anonymous guest account: a random identifier, with no name, no e-mail address and no password.
+- The first time you use an online feature, the game creates an anonymous guest account: a random
+  identifier, with no name, no e-mail address and no password.
+- To buy skins, or to find your progress on another device, you sign in with an external service (Google,
+  Discord or Apple, depending on what the game offers). We keep only the identifier it gives us.
 - Your player name is shown to the other players of an online game.
 - Skins sold for real money are paid through Google Play: we never see your card, your name or your e-mail address.
 - In Settings you can export your data and delete your account, with immediate effect.
@@ -24,7 +26,7 @@ browsers. Contact: erci.david.anderson@gmail.com
 ## Data stored on your device
 
 Your player name, settings, progress, progress not yet sent to the server and, once it exists, the key of
-your guest account are stored in the game's local storage. On Android they may be included in your device's backup
+your account are stored in the game's local storage. On Android they may be included in your device's backup
 (to your Google account) if you have enabled it. They are removed when you uninstall the game or clear its
 storage (in a browser: the site data).
 
@@ -34,6 +36,8 @@ storage (in a browser: the site data).
 |---|---|---|
 | Random account identifier and creation date | Recognise your account | Until you delete it |
 | Progress, credits, items, missions, statistics and the history of what you earned and spent | Run the game and keep your progress | Until you delete your account |
+| If you sign in: the service used (Google, Discord or Apple) and the identifier it gives us for you | Recognise your account on all your devices | Until you delete your account |
+| While you sign in: one-time codes and that same identifier | Finish signing in safely | Valid for 10 minutes, erased within about a day |
 | Player name and moves during an online game | Run the game with the other players | Until the game ends, then erased |
 | If you buy a skin: the skin, the Google Play order number, the date, a fingerprint (hash) of the receipt and any refund | Give you the skin, give it back on another device, handle refunds | Until you delete your account |
 
@@ -46,8 +50,21 @@ few days in its technical logs.
 We never ask for your name, e-mail address, location, contacts or any other data from your device. The game
 has no chat between players: besides player names, the only messages are a few ready-made emotes.
 
-Sign-in with an external account (such as Google) is not offered at the moment. If it is added, this
-policy will be updated first.
+## Signing in
+
+Signing in is optional to play, and required to buy skins, with Credits or with money. The game opens the page
+of the service you choose, in your browser; we never see your password. We ask for the smallest
+access each service allows and keep only the identifier it gives us for you: no name, e-mail address, picture or
+list of friends. Discord also sends our server your public profile (such as your username and picture);
+we read only the identifier in it and store nothing else.
+
+The service you choose learns that you sign in to Colony Panic, and handles that under its own privacy
+policy: [Google](https://policies.google.com/privacy), [Discord](https://discord.com/privacy),
+[Apple](https://www.apple.com/legal/privacy/). You can withdraw the game's access in the settings of your account
+with that service; this does not delete your game account.
+
+If you sign in to an account that already exists, the progress of the guest you were playing as is added to it
+and that guest account is erased.
 
 ## Purchases
 
@@ -56,7 +73,7 @@ payment: we never see your card, your billing address, your name or your e-mail 
 
 When the game starts and when you open the shop, the app asks Google Play for the prices and for the
 purchases made in this game with the Google account of the device. For each purchase to deliver or to
-restore, it sends our server the receipt given by Google Play. The server checks it with Google, then gives
+restore, and only if you are signed in to the game, it sends our server the receipt given by Google Play. The server checks it with Google, then gives
 the skin. Once a day, the server also asks Google which purchases were refunded.
 
 Google Play also gives us, as the seller, a list of orders (order number, date, skin, amount, and the
@@ -71,11 +88,12 @@ European Economic Area are covered by the European Commission's standard contrac
 EU–US Data Privacy Framework, as set out in Cloudflare's data processing addendum. The Android app is
 distributed by Google Play, whose own processing is described in the
 [Google privacy policy](https://policies.google.com/privacy). If you buy a skin, our server also sends the
-receipt back to Google to check it. We do not give data to anyone else.
+receipt back to Google to check it. If you sign in, our server also exchanges a one-time code with the
+service you chose (Google, Discord or Apple). We do not give data to anyone else.
 
 ## Legal basis
 
-- Guest account, progress and online games: performance of the service you ask for when
+- Account (guest or signed in), progress and online games: performance of the service you ask for when
   you use an online feature (GDPR art. 6(1)(b)).
 - Purchases: performance of the contract (art. 6(1)(b)); accounts and taxes: our legal obligations (art. 6(1)(c)).
 - Limiting abuse and keeping the service secure: our legitimate interest (art. 6(1)(f)).
@@ -91,7 +109,8 @@ contact us and we will delete the account.
 
 - **Export your data:** Settings > Export my data.
 - **Delete your account and all its data:** Settings > Delete my data. It is immediate and cannot be undone.
-  It does not refund your purchases, but "Restore purchases" can give the skins to a new account.
+  It does not refund your purchases, but "Restore purchases" in the Android app can give the skins to a new
+  account, once you have signed in.
   If you no longer have the game, see [how to delete your account](/colony-panic/delete-account/).
 - **Change your player name:** Profile.
 - Depending on where you live (e.g. GDPR in Europe), you have rights of access, rectification, erasure,
@@ -119,8 +138,11 @@ dans les navigateurs. Contact : erci.david.anderson@gmail.com
 - Pas de publicité, pas de traceur, pas de statistiques d'usage, pas de rapport de plantage. Nous ne vendons
   aucune donnée.
 - Tu peux jouer en solo sans aucun compte. Les parties solo et les réglages restent sur ton appareil.
-- La première fois que tu utilises une fonction en ligne (partie en ligne, boutique), le jeu
-  crée un compte invité anonyme : un identifiant aléatoire, sans nom, sans adresse e-mail et sans mot de passe.
+- La première fois que tu utilises une fonction en ligne, le jeu crée un compte invité anonyme : un
+  identifiant aléatoire, sans nom, sans adresse e-mail et sans mot de passe.
+- Pour acheter des skins, ou retrouver ta progression sur un autre appareil, tu te connectes avec un service
+  externe (Google, Discord ou Apple, selon ce que le jeu propose). Nous ne gardons que l'identifiant qu'il
+  nous donne.
 - Ton pseudo est montré aux autres joueurs d'une partie en ligne.
 - Les skins vendus en argent réel se paient par Google Play : nous ne voyons ni ta carte, ni ton nom, ni ton
   adresse e-mail.
@@ -129,7 +151,7 @@ dans les navigateurs. Contact : erci.david.anderson@gmail.com
 ## Données stockées sur ton appareil
 
 Ton pseudo, tes réglages, ta progression, ce qui n'a pas encore été envoyé au serveur et, une fois créée, la
-clé de ton compte invité
+clé de ton compte
 sont enregistrés dans le stockage local du jeu. Sur Android, ils peuvent être inclus dans la sauvegarde de
 ton appareil (sur ton compte Google) si elle est activée. Ils sont supprimés quand tu désinstalles le jeu ou
 effaces son stockage (dans un navigateur : les données du site).
@@ -140,6 +162,8 @@ effaces son stockage (dans un navigateur : les données du site).
 |---|---|---|
 | Identifiant aléatoire du compte et date de création | Reconnaître ton compte | Jusqu'à sa suppression |
 | Progression, crédits, objets, missions, statistiques et historique de ce que tu as gagné et dépensé | Faire fonctionner le jeu et garder ta progression | Jusqu'à la suppression du compte |
+| Si tu te connectes : le service utilisé (Google, Discord ou Apple) et l'identifiant qu'il nous donne pour toi | Reconnaître ton compte sur tous tes appareils | Jusqu'à la suppression du compte |
+| Pendant la connexion : des codes à usage unique et ce même identifiant | Terminer la connexion en sécurité | Valables 10 minutes, effacés sous un jour environ |
 | Pseudo et coups joués pendant une partie en ligne | Faire jouer la partie avec les autres joueurs | Jusqu'à la fin de la partie, puis effacés |
 | Si tu achètes un skin : le skin, le numéro de commande Google Play, la date, une empreinte du reçu et un éventuel remboursement | Te donner le skin, le rendre sur un autre appareil, traiter les remboursements | Jusqu'à la suppression du compte |
 
@@ -153,8 +177,21 @@ Nous ne demandons jamais ton nom, ton adresse e-mail, ta position, tes contacts 
 appareil. Le jeu n'a pas de discussion entre joueurs : en dehors des pseudos, les seuls messages sont
 quelques emotes toutes faites.
 
-La connexion avec un compte externe (comme Google) n'est pas proposée pour l'instant. Si elle est ajoutée,
-cette politique sera mise à jour avant.
+## Connexion
+
+Se connecter est facultatif pour jouer, et obligatoire pour acheter des skins, avec des Crédits ou en argent réel.
+Le jeu ouvre la page du service que tu choisis, dans ton navigateur ; nous ne voyons jamais ton mot de passe.
+Nous demandons l'accès le plus réduit que chaque service permet, et ne gardons que l'identifiant qu'il nous donne
+pour toi : ni nom, ni adresse e-mail, ni photo, ni liste d'amis. Discord envoie aussi à notre serveur ton profil public
+(comme ton nom d'utilisateur et ton image) ; nous n'y lisons que l'identifiant et n'enregistrons rien d'autre.
+
+Le service choisi sait que tu te connectes à Colony Panic, et traite cette information selon ses propres
+règles : [Google](https://policies.google.com/privacy?hl=fr), [Discord](https://discord.com/privacy),
+[Apple](https://www.apple.com/fr/legal/privacy/). Tu peux retirer l'accès du jeu dans les réglages de ton compte
+chez ce service ; cela ne supprime pas ton compte du jeu.
+
+Si tu te connectes à un compte qui existe déjà, la progression de l'invité avec lequel tu jouais s'y ajoute, et ce
+compte invité est effacé.
 
 ## Achats
 
@@ -163,8 +200,8 @@ s'occupe de tout le paiement : nous ne voyons ni ta carte, ni ton adresse de fac
 adresse e-mail.
 
 Quand le jeu démarre et quand tu ouvres la boutique, l'application demande à Google Play les prix et les
-achats faits dans ce jeu avec le compte Google de l'appareil. Pour chaque achat à livrer ou à restaurer, elle
-envoie à notre serveur le reçu donné par Google Play. Le serveur le vérifie auprès de Google, puis donne le
+achats faits dans ce jeu avec le compte Google de l'appareil. Pour chaque achat à livrer ou à restaurer, et
+seulement si tu es connecté au jeu, elle envoie à notre serveur le reçu donné par Google Play. Le serveur le vérifie auprès de Google, puis donne le
 skin. Une fois par jour, le serveur demande aussi à Google quels achats ont été remboursés.
 
 Google Play nous donne aussi, en tant que vendeur, une liste des commandes (numéro, date, skin, montant, pays
@@ -179,12 +216,13 @@ transferts hors de l'Espace économique européen sont encadrés par les clauses
 Commission européenne et le cadre de protection des données UE–États-Unis, selon l'avenant sur le
 traitement des données de Cloudflare. L'application Android est distribuée par Google Play, dont le
 traitement est décrit dans les [règles de confidentialité de Google](https://policies.google.com/privacy?hl=fr).
-Si tu achètes un skin, notre serveur renvoie aussi le reçu à Google pour le vérifier. Nous ne transmettons de
-données à personne d'autre.
+Si tu achètes un skin, notre serveur renvoie aussi le reçu à Google pour le vérifier. Si tu te connectes,
+notre serveur échange aussi un code à usage unique avec le service choisi (Google, Discord ou Apple). Nous ne
+transmettons de données à personne d'autre.
 
 ## Bases légales
 
-- Compte invité, progression et parties en ligne : exécution du service que tu demandes
+- Compte (invité ou connecté), progression et parties en ligne : exécution du service que tu demandes
   en utilisant une fonction en ligne (RGPD, art. 6.1.b).
 - Achats : exécution du contrat (art. 6.1.b) ; comptabilité et impôts : nos obligations légales (art. 6.1.c).
 - Limitation des abus et sécurité du service : notre intérêt légitime (art. 6.1.f).
@@ -200,8 +238,8 @@ en ligne, écris-nous et nous supprimerons le compte.
 
 - **Exporter tes données :** Réglages > Exporter mes données.
 - **Supprimer ton compte et toutes ses données :** Réglages > Supprimer mes données. C'est immédiat et
-  définitif. Tes achats ne sont pas remboursés, mais « Restaurer les achats » peut rendre les skins à un nouveau
-  compte. Si tu n'as plus le jeu, voir [comment supprimer ton compte](/colony-panic/delete-account/).
+  définitif. Tes achats ne sont pas remboursés, mais « Restaurer les achats », dans l'application Android, peut
+  rendre les skins à un nouveau compte, une fois connecté. Si tu n'as plus le jeu, voir [comment supprimer ton compte](/colony-panic/delete-account/).
 - **Changer de pseudo :** Profil.
 - Selon ton pays (par exemple le RGPD en Europe), tu disposes de droits d'accès, de rectification,
   d'effacement, de limitation, de portabilité et d'opposition. Écris à erci.david.anderson@gmail.com ; nous
