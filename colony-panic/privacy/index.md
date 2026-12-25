@@ -6,7 +6,7 @@ lang: en
 
 # Colony Panic – Privacy policy
 
-*Last updated: 09/12/2026* — [Version française plus bas](#fr)
+*Last updated: 24/12/2026* — [Version française plus bas](#fr)
 
 Colony Panic ("the game") is a card game published by Devus Technologies ("we"), on Android and in web
 browsers. Contact: erci.david.anderson@gmail.com
@@ -15,10 +15,9 @@ browsers. Contact: erci.david.anderson@gmail.com
 
 - No ads, no trackers, no usage statistics, no crash reports, no purchases with real money. We never sell data.
 - You can play solo without any account. Solo games, settings and progress stay on your device.
-- The first time you use an online feature (online game, daily challenge, shop), the game creates an
+- The first time you use an online feature (online game, shop), the game creates an
   anonymous guest account: a random identifier, with no name, no e-mail address and no password.
-- Your player name is shown to the other players of an online game and, if you play the daily challenge,
-  in its public ranking.
+- Your player name is shown to the other players of an online game.
 - In Settings you can export your data and delete your account, with immediate effect.
 
 ## Data stored on your device
@@ -34,7 +33,6 @@ storage (in a browser: the site data).
 |---|---|---|
 | Random account identifier and creation date | Recognise your account | Until you delete it |
 | Progress, credits, items, missions, statistics and the history of what you earned and spent | Run the game and keep your progress | Until you delete your account |
-| Player name, score and date of your daily challenges | Public daily ranking | Until you delete your account |
 | Player name and moves during an online game | Run the game with the other players | Until the game ends, then erased |
 
 To check that an item of the shop is available in your region, the server reads the country of your
@@ -59,7 +57,7 @@ distributed by Google Play, whose own processing is described in the
 
 ## Legal basis
 
-- Guest account, progress, online games and daily ranking: performance of the service you ask for when
+- Guest account, progress and online games: performance of the service you ask for when
   you use an online feature (GDPR art. 6(1)(b)).
 - Limiting abuse and keeping the service secure: our legitimate interest (art. 6(1)(f)).
 - The game works fully offline in solo without any of the processing above.
@@ -91,7 +89,7 @@ We will update this page if the game's data practices change, and update the dat
 # Colony Panic – Politique de confidentialité
 {: #fr}
 
-*Dernière mise à jour : 09/12/2026*
+*Dernière mise à jour : 24/12/2026*
 
 Colony Panic (« le jeu ») est un jeu de cartes publié par Devus Technologies (« nous »), sur Android et
 dans les navigateurs. Contact : erci.david.anderson@gmail.com
@@ -101,10 +99,9 @@ dans les navigateurs. Contact : erci.david.anderson@gmail.com
 - Pas de publicité, pas de traceur, pas de statistiques d'usage, pas de rapport de plantage, aucun achat
   avec de l'argent réel. Nous ne vendons aucune donnée.
 - Tu peux jouer en solo sans aucun compte. Les parties solo, les réglages et la progression restent sur ton appareil.
-- La première fois que tu utilises une fonction en ligne (partie en ligne, défi du jour, boutique), le jeu
+- La première fois que tu utilises une fonction en ligne (partie en ligne, boutique), le jeu
   crée un compte invité anonyme : un identifiant aléatoire, sans nom, sans adresse e-mail et sans mot de passe.
-- Ton pseudo est montré aux autres joueurs d'une partie en ligne et, si tu joues le défi du jour, dans son
-  classement public.
+- Ton pseudo est montré aux autres joueurs d'une partie en ligne.
 - Dans les Réglages, tu peux exporter tes données et supprimer ton compte, avec effet immédiat.
 
 ## Données stockées sur ton appareil
@@ -121,7 +118,6 @@ effaces son stockage (dans un navigateur : les données du site).
 |---|---|---|
 | Identifiant aléatoire du compte et date de création | Reconnaître ton compte | Jusqu'à sa suppression |
 | Progression, crédits, objets, missions, statistiques et historique de ce que tu as gagné et dépensé | Faire fonctionner le jeu et garder ta progression | Jusqu'à la suppression du compte |
-| Pseudo, score et date de tes défis du jour | Classement public du jour | Jusqu'à la suppression du compte |
 | Pseudo et coups joués pendant une partie en ligne | Faire jouer la partie avec les autres joueurs | Jusqu'à la fin de la partie, puis effacés |
 
 Pour vérifier qu'un objet de la boutique est disponible dans ta région, le serveur lit le pays de ta
@@ -148,7 +144,7 @@ Nous ne transmettons de données à personne d'autre.
 
 ## Bases légales
 
-- Compte invité, progression, parties en ligne et classement du jour : exécution du service que tu demandes
+- Compte invité, progression et parties en ligne : exécution du service que tu demandes
   en utilisant une fonction en ligne (RGPD, art. 6.1.b).
 - Limitation des abus et sécurité du service : notre intérêt légitime (art. 6.1.f).
 - Le jeu fonctionne entièrement hors connexion en solo, sans aucun des traitements ci-dessus.
