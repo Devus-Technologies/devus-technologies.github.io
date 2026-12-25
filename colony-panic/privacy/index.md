@@ -17,8 +17,8 @@ browsers. Contact: erci.david.anderson@gmail.com
 - You can play solo without any account. Solo games and settings stay on your device.
 - The first time you use an online feature, the game creates an anonymous guest account: a random
   identifier, with no name, no e-mail address and no password.
-- To buy skins, or to find your progress on another device, you sign in with an external service (Google,
-  Discord or Apple, depending on what the game offers). We keep only the identifier it gives us.
+- To buy skins with real money, or to find your progress on another device, you sign in with an external
+  service (Google, Discord or Apple, depending on what the game offers). We keep only the identifier it gives us.
 - Your player name is shown to the other players of an online game.
 - Skins sold for real money are paid through Google Play: we never see your card, your name or your e-mail address.
 - In Settings you can export your data and delete your account, with immediate effect.
@@ -52,7 +52,7 @@ has no chat between players: besides player names, the only messages are a few r
 
 ## Signing in
 
-Signing in is optional to play, and required to buy skins, with Credits or with money. The game opens the page
+Signing in is optional to play and to spend Credits, and required to buy skins with real money. The game opens the page
 of the service you choose, in your browser; we never see your password. We ask for the smallest
 access each service allows and keep only the identifier it gives us for you: no name, e-mail address, picture or
 list of friends. Discord also sends our server your public profile (such as your username and picture);
@@ -140,8 +140,8 @@ dans les navigateurs. Contact : erci.david.anderson@gmail.com
 - Tu peux jouer en solo sans aucun compte. Les parties solo et les réglages restent sur ton appareil.
 - La première fois que tu utilises une fonction en ligne, le jeu crée un compte invité anonyme : un
   identifiant aléatoire, sans nom, sans adresse e-mail et sans mot de passe.
-- Pour acheter des skins, ou retrouver ta progression sur un autre appareil, tu te connectes avec un service
-  externe (Google, Discord ou Apple, selon ce que le jeu propose). Nous ne gardons que l'identifiant qu'il
+- Pour acheter des skins en argent réel, ou retrouver ta progression sur un autre appareil, tu te connectes
+  avec un service externe (Google, Discord ou Apple, selon ce que le jeu propose). Nous ne gardons que l'identifiant qu'il
   nous donne.
 - Ton pseudo est montré aux autres joueurs d'une partie en ligne.
 - Les skins vendus en argent réel se paient par Google Play : nous ne voyons ni ta carte, ni ton nom, ni ton
@@ -179,7 +179,7 @@ quelques emotes toutes faites.
 
 ## Connexion
 
-Se connecter est facultatif pour jouer, et obligatoire pour acheter des skins, avec des Crédits ou en argent réel.
+Se connecter est facultatif pour jouer et dépenser des Crédits, et obligatoire pour acheter des skins en argent réel.
 Le jeu ouvre la page du service que tu choisis, dans ton navigateur ; nous ne voyons jamais ton mot de passe.
 Nous demandons l'accès le plus réduit que chaque service permet, et ne gardons que l'identifiant qu'il nous donne
 pour toi : ni nom, ni adresse e-mail, ni photo, ni liste d'amis. Discord envoie aussi à notre serveur ton profil public
