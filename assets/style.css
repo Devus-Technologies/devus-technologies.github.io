@@ -1,45 +1,90 @@
-:root{--sky:#a8dcfb;--ink:#1f2433;--paper:#fff;--orange:#ff8a3a;--accent:#b8400b;--muted:#4a5266}
-@media (prefers-color-scheme:dark){:root{--sky:#14263a;--ink:#eef2fa;--paper:#1d2a3d;--orange:#ff8a3a;--accent:#ffb27a;--muted:#b9c3d6}}
+/* Devus Technologies, "Prompt" identity.
+   Graphite #15171C, slate #2A2E37, paper #F5F6F2.
+   Accent: console green #0B7F55 on light backgrounds, mint #3EF0A6 on dark ones, never the reverse. */
+@font-face{font-family:Nunito;font-weight:400;font-display:swap;src:url(brand/nunito-regular.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(brand/nunito-bold.woff2) format("woff2")}
+:root{color-scheme:light dark;--graphite:#15171c;--slate:#2a2e37;--mint:#3ef0a6;
+  --bg:#f5f6f2;--surface:#fff;--ink:#15171c;--muted:#555b67;--line:#d3d6d0;--accent:#0b7f55;--on-accent:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#15171c;--surface:#2a2e37;--ink:#fff;--muted:#b7bcc7;--line:#454b58;--accent:#3ef0a6;--on-accent:#15171c}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--sky);color:var(--ink);font:18px/1.6 Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:12px 16px;max-width:900px;margin:0 auto}
-.brand{display:flex;gap:10px;align-items:center;font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none}
-.brand img{border-radius:10px}
-nav a{margin-left:14px;color:var(--ink);font-weight:700}
-main{max-width:900px;margin:8px auto 24px;padding:20px 20px 28px;background:var(--paper);border:3px solid var(--ink);border-radius:18px;box-shadow:0 6px 0 var(--ink)}
-@media(max-width:940px){main{margin-left:12px;margin-right:12px}}
-h1,h2,h3{line-height:1.25}
-h1{font-size:1.9rem;margin-top:.2em}
-h2{font-size:1.35rem;margin-top:1.6em;border-bottom:3px solid var(--sky);padding-bottom:.2em}
-a{color:var(--accent)}
+body{margin:0;overflow-x:clip;overflow-wrap:break-word;background:var(--bg);color:var(--ink);font:18px/1.6 Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent);text-underline-offset:.15em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+::selection{background:var(--mint);color:var(--graphite)}
 img{max-width:100%;height:auto}
+code,pre{font-family:"JetBrains Mono",ui-monospace,Consolas,Menlo,monospace;font-size:.9em}
+
+/* Header: always graphite, so the reversed logo always applies */
+.top,.intro{--accent:#3ef0a6;--on-accent:#15171c;--ink:#fff;--muted:#b7bcc7;--line:#454b58;background-color:var(--graphite);color:var(--ink)}
+.top{border-bottom:1px solid var(--slate)}
+.wrap,main,footer{max-width:940px;margin:0 auto;padding-left:20px;padding-right:20px}
+.wrap{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+.brand{display:block;line-height:0;margin-left:-11px}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a{padding:8px 0;color:var(--ink);font-weight:700;text-decoration:none}
+nav a:hover{color:var(--accent);text-decoration:underline;text-decoration-thickness:2px}
+
+main{padding-top:28px;padding-bottom:48px}
+h1,h2,h3{line-height:1.2;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(2rem,1.5rem + 2vw,2.75rem);margin:.5em 0 .4em}
+h2{font-size:1.5rem;margin:2em 0 .5em}
+h3{font-size:1.15rem;margin:1.6em 0 .4em}
+main p,main li{max-width:44em}
+li{margin:.3em 0}
+li::marker{color:var(--accent)}
+hr{border:0;border-top:1px solid var(--line);margin:3em 0}
 table{border-collapse:collapse;display:block;overflow-x:auto;margin:1em 0}
-th,td{border:2px solid var(--ink);padding:6px 10px;text-align:left;vertical-align:top}
-th{background:var(--sky);color:#1f2433}
-.btn{display:inline-block;background:var(--orange);color:#1f2433;font-weight:800;text-decoration:none;padding:10px 18px;border:3px solid var(--ink);border-radius:14px;box-shadow:0 4px 0 var(--ink);margin:4px 8px 8px 0}
-.lang{display:flex;gap:8px;margin-bottom:8px}
-.lang button{font:inherit;font-weight:800;padding:4px 14px;border:3px solid var(--ink);border-radius:12px;background:var(--paper);color:var(--ink);cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--orange);color:#1f2433}
-.hero img{border:3px solid var(--ink);border-radius:12px}
+th,td{border:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:var(--surface);font-weight:700}
 .note{color:var(--muted);font-size:.95rem}
-footer{max-width:900px;margin:0 auto;padding:0 20px 28px;color:var(--ink);font-size:.9rem}
+.hero{max-width:none}
+.hero img{display:block}
+
+/* Home page band: dot grid and chevrons of the brand banners, full width */
+.intro{margin:-28px calc(50% - 50vw) 32px;padding:28px calc(50vw - 50%) 44px;
+  background-image:url(brand/chevrons.svg),radial-gradient(circle at 18px 18px,rgb(255 255 255/.1) 1.6px,transparent 2.1px);
+  background-repeat:no-repeat,repeat;background-position:right max(16px,calc(50vw - 480px)) center,0 0;background-size:auto,36px 36px}
+.intro h1{font-size:clamp(2.2rem,1.4rem + 3.6vw,3.5rem);margin:.7em 0 .25em}
+.intro p{max-width:30em;margin:0;font-size:1.2rem}
+
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);font-weight:700;line-height:1.4;text-decoration:none;padding:10px 18px;border:2px solid var(--accent);margin:4px 8px 8px 0}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--muted)}
+.btn.alt:hover{border-color:var(--accent);color:var(--accent)}
+
+.lang{display:flex;margin-bottom:8px}
+.lang button{font:inherit;font-size:1rem;font-weight:700;padding:5px 14px;border:2px solid var(--muted);background:transparent;color:var(--ink);cursor:pointer}
+.lang button+button{margin-left:-2px}
+.lang button:hover{color:var(--accent)}
+.lang button[aria-pressed=true]{position:relative;background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.lang button:focus-visible{z-index:1}
+
 body.js [data-l]{display:none}
 body.js.en [data-l=en],body.js.fr [data-l=fr]{display:block}
-.cards{display:grid;gap:14px;margin:18px 0}
-.card{display:flex;gap:16px;align-items:center;padding:14px;color:var(--ink);text-decoration:none;border:3px solid var(--ink);border-radius:16px;box-shadow:0 4px 0 var(--ink);background:var(--paper)}
-.card>a{flex:none}
-.card img{border-radius:18px;flex:none}
-.card strong{display:block;font-size:1.25rem}
+
+.cards{display:grid;gap:16px;margin:0 0 18px}
+.card{display:flex;gap:24px;align-items:flex-start;padding:24px;border:1px solid var(--line);background:var(--surface)}
+.card>a{flex:none;line-height:0}
+.card img{flex:none}
+.card>a img{border-radius:18px}
+.card strong{display:block;font-size:1.4rem;font-weight:800;line-height:1.25;margin-bottom:4px}
 .card strong a{color:var(--ink);text-decoration:none}
-.card strong a:hover{text-decoration:underline}
-.card .links{margin-top:8px}
+.card strong a:hover{color:var(--accent);text-decoration:underline}
+.card .links{margin-top:14px}
+.card .btn{margin-bottom:4px}
 body.js.en .card .links[data-l=en],body.js.fr .card .links[data-l=fr]{display:flex}
-.links{display:flex;flex-wrap:wrap;align-items:center;gap:0}
-.btn.alt{background:var(--paper);color:var(--ink)}
-.btn:hover{filter:brightness(1.06)}
-.store{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
-.play{display:inline-block;margin:4px 12px 8px 0;line-height:0;border-radius:10px}
+.links{display:flex;flex-wrap:wrap;align-items:flex-start;gap:0}
+
+/* Google Play badge: keep a quarter of its height (14 to 16px) clear on every side */
+.store{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.store .btn{margin:4px 0}
+.play{display:inline-block;margin:0 16px 12px 0;line-height:0}
 .play img{display:block;height:56px;width:auto}
-.store .play{margin-right:0}
+.store .play{margin:4px 0}
 .store .play img{height:64px}
-@media(max-width:520px){.card{flex-direction:column;align-items:flex-start}}
+
+footer{padding-top:20px;padding-bottom:28px;color:var(--muted);font-size:.95rem}
+footer p{margin:0;padding-top:20px;border-top:1px solid var(--line)}
+@media(max-width:860px){.intro{background-image:none,radial-gradient(circle at 18px 18px,rgb(255 255 255/.1) 1.6px,transparent 2.1px)}}
+@media(max-width:520px){.card{flex-direction:column;gap:16px;padding:20px}}

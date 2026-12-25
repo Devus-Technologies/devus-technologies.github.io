@@ -5,16 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} – {% endif %}Devus Technologies</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
-  <link rel="icon" href="/assets/packet-odyssey/icon-512.png">
+  <meta name="theme-color" content="#15171C">
+  <meta property="og:site_name" content="Devus Technologies">
+  <meta property="og:title" content="{{ page.title | default: site.title }}">
+  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/brand/og-image-1200x630.png' | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/brand/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="/">Devus Technologies</a>
-    <nav>
-      <a href="/">Apps</a>
-      <a href="/legal/">Legal / Mentions légales</a>
-    </nav>
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/brand/logo-horizontal-reversed.svg" alt="Devus Technologies" width="215" height="70"></a>
+      <nav>
+        <a href="/">Apps</a>
+        <a href="/legal/">Legal / Mentions légales</a>
+      </nav>
+    </div>
   </header>
   <main>
     {{ content }}
