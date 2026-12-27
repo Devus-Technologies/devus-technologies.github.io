@@ -6,7 +6,7 @@ lang: en
 
 # Colony Panic – Privacy policy
 
-*Last updated: 25/12/2026* — [Version française plus bas](#fr)
+*Last updated: 27/12/2026* — [Version française plus bas](#fr)
 
 Colony Panic ("the game") is a card game published by Devus Technologies ("we"), on Android and in web
 browsers. Contact: erci.david.anderson@gmail.com
@@ -19,7 +19,7 @@ browsers. Contact: erci.david.anderson@gmail.com
   identifier, with no name, no e-mail address and no password.
 - To buy skins with real money, or to find your progress on another device, you sign in with an external
   service (Google, Discord or Apple, depending on what the game offers). We keep only the identifier it gives us.
-- Your player name is shown to the other players of an online game.
+- Your player name, two words picked from our lists, is shown to the other players of an online game.
 - Skins sold for real money are paid through Google Play: we never see your card, your name or your e-mail address.
 - In Settings you can export your data and delete your account, with immediate effect.
 
@@ -101,8 +101,8 @@ service you chose (Google, Discord or Apple). We do not give data to anyone else
 
 ## Children and teenagers
 
-The game is intended for players aged 13 and over and is not directed at children under 13. Please use a
-player name that is not your real name. If you believe a child under 13 has used the online features,
+The game is intended for players aged 13 and over and is not directed at children under 13. A player
+name is made of two words from our lists, so it cannot reveal a real name. If you believe a child under 13 has used the online features,
 contact us and we will delete the account.
 
 ## Your choices and rights
@@ -128,7 +128,7 @@ We will update this page if the game's data practices change, and update the dat
 # Colony Panic – Politique de confidentialité
 {: #fr}
 
-*Dernière mise à jour : 25/12/2026*
+*Dernière mise à jour : 27/12/2026*
 
 Colony Panic (« le jeu ») est un jeu de cartes publié par Devus Technologies (« nous »), sur Android et
 dans les navigateurs. Contact : erci.david.anderson@gmail.com
@@ -143,7 +143,7 @@ dans les navigateurs. Contact : erci.david.anderson@gmail.com
 - Pour acheter des skins en argent réel, ou retrouver ta progression sur un autre appareil, tu te connectes
   avec un service externe (Google, Discord ou Apple, selon ce que le jeu propose). Nous ne gardons que l'identifiant qu'il
   nous donne.
-- Ton pseudo est montré aux autres joueurs d'une partie en ligne.
+- Ton pseudo, deux mots choisis dans nos listes, est montré aux autres joueurs d'une partie en ligne.
 - Les skins vendus en argent réel se paient par Google Play : nous ne voyons ni ta carte, ni ton nom, ni ton
   adresse e-mail.
 - Dans les Réglages, tu peux exporter tes données et supprimer ton compte, avec effet immédiat.
@@ -230,8 +230,8 @@ transmettons de données à personne d'autre.
 
 ## Enfants et adolescents
 
-Le jeu s'adresse aux joueurs de 13 ans et plus et n'est pas destiné aux enfants de moins de 13 ans. Choisis
-un pseudo qui n'est pas ton vrai nom. Si tu penses qu'un enfant de moins de 13 ans a utilisé les fonctions
+Le jeu s'adresse aux joueurs de 13 ans et plus et n'est pas destiné aux enfants de moins de 13 ans. Un
+pseudo se compose de deux mots de nos listes : il ne peut pas révéler un vrai nom. Si tu penses qu'un enfant de moins de 13 ans a utilisé les fonctions
 en ligne, écris-nous et nous supprimerons le compte.
 
 ## Tes choix et tes droits
