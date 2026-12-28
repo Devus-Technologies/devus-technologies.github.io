@@ -28,7 +28,7 @@ Devus Technologies est responsable de vos données. Contact : erci.david.anderso
 
 | Données | Pourquoi | Combien de temps |
 |---|---|---|
-| Adresse e-mail et prénom | Créer et reconnaître votre compte, vous envoyer le code de connexion | Tant que le compte existe |
+| Adresse e-mail et prénom | Créer et reconnaître votre compte, vous envoyer le code de connexion | Tant que le compte existe. Brevo garde un historique des e-mails envoyés pendant une durée limitée |
 | Publications : texte, photos, commune, quartier, prénom et téléphone que vous indiquez | Les montrer aux habitants | Jusqu'à ce que vous supprimiez la publication ou le compte |
 | Pour une mairie : nom, fonction, e-mail et téléphone professionnels | Vérifier que la demande vient bien de la mairie | Tant que le compte existe. Seul l'administrateur les voit |
 | Signalements et personnes bloquées | Modération et protection des membres | Tant que le compte existe. La personne signalée ou bloquée ne sait pas que c'est vous |
@@ -59,7 +59,8 @@ orientation sexuelle…) : elles seraient visibles par tous.
 - Notre hébergeur **Supabase** (base de données, connexion et photos), qui stocke les données dans
   l'Union européenne. Supabase est une société américaine : un accès éventuel depuis l'étranger est encadré
   par les clauses contractuelles types de la Commission européenne.
-- Le service qui envoie les e-mails de connexion reçoit votre adresse e-mail pour vous écrire.
+- **Brevo** (Sendinblue SAS, société française) envoie les e-mails de connexion. Il reçoit votre adresse e-mail
+  et le contenu de l'e-mail (votre code), uniquement pour vous l'envoyer.
 - Si la connexion avec Google est proposée et que vous la choisissez, Google sait que vous vous connectez à
   Commun'Annonces. Nous ne recevons que votre adresse e-mail et votre nom.
 - La recherche de commune et les coordonnées des mairies utilisent des services publics de l'État
@@ -118,7 +119,7 @@ Devus Technologies is responsible for your data. Contact: erci.david.anderson@gm
 
 | Data | Why | How long |
 |---|---|---|
-| E-mail address and first name | Create and recognise your account, send you the sign-in code | As long as the account exists |
+| E-mail address and first name | Create and recognise your account, send you the sign-in code | As long as the account exists. Brevo keeps a log of sent e-mails for a limited time |
 | Posts: text, photos, town, neighbourhood, first name and phone number you enter | Show them to residents | Until you delete the post or the account |
 | For a town hall: name, job, work e-mail and phone number | Check that the request really comes from the town hall | As long as the account exists. Only the administrator sees them |
 | Reports and blocked people | Moderation and protection of members | As long as the account exists. The reported or blocked person does not know it was you |
@@ -147,7 +148,8 @@ orientation…): it would be visible to everyone.
 - Our host **Supabase** (database, sign-in and photos), which stores the data in the European Union. Supabase
   is an American company: any access from abroad is covered by the standard contractual clauses of the
   European Commission.
-- The service that sends the sign-in e-mails receives your e-mail address in order to write to you.
+- **Brevo** (Sendinblue SAS, a French company) sends the sign-in e-mails. It receives your e-mail address and
+  the content of the e-mail (your code), only to send it to you.
 - If signing in with Google is offered and you choose it, Google knows that you sign in to Commun'Annonces.
   We receive only your e-mail address and your name.
 - The town search and the contact details of town halls use public services of the French State
