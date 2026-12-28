@@ -32,6 +32,7 @@ Devus Technologies est responsable de vos données. Contact : erci.david.anderso
 | Publications : texte, photos, commune, quartier, prénom et téléphone que vous indiquez | Les montrer aux habitants | Jusqu'à ce que vous supprimiez la publication ou le compte |
 | Pour une mairie : nom, fonction, e-mail et téléphone professionnels | Vérifier que la demande vient bien de la mairie | Tant que le compte existe. Seul l'administrateur les voit |
 | Signalements et personnes bloquées | Modération et protection des membres | Tant que le compte existe. La personne signalée ou bloquée ne sait pas que c'est vous |
+| Si vous vous connectez avec Google : identifiant Google, nom et prénom, lien vers votre photo de profil Google | Reconnaître votre compte. Votre nom Google n'est pas affiché dans l'application et votre photo Google n'est pas copiée | Tant que le compte existe |
 | Notifications de l'application (par exemple : publication retirée) | Vous prévenir | Tant que le compte existe |
 | Journaux techniques chez notre hébergeur (adresse IP, date) | Sécurité | Quelques jours, effacés automatiquement |
 | Si le compte a été suspendu : empreinte illisible (hachage) de l'adresse e-mail | Empêcher le retour d'un compte suspendu | Même après la suppression du compte |
@@ -62,7 +63,10 @@ orientation sexuelle…) : elles seraient visibles par tous.
 - **Brevo** (Sendinblue SAS, société française) envoie les e-mails de connexion. Il reçoit votre adresse e-mail
   et le contenu de l'e-mail (votre code), uniquement pour vous l'envoyer.
 - Si la connexion avec Google est proposée et que vous la choisissez, Google sait que vous vous connectez à
-  Commun'Annonces. Nous ne recevons que votre adresse e-mail et votre nom.
+  Commun'Annonces. Google nous transmet votre adresse e-mail, vos nom et prénom, le lien vers votre photo de
+  profil et l'identifiant qu'il vous attribue. Nous ne voyons jamais votre mot de passe Google et n'avons accès à
+  rien d'autre (contacts, e-mails, fichiers). Vous pouvez retirer l'accès à tout moment dans votre compte Google,
+  rubrique des applications tierces.
 - La recherche de commune et les coordonnées des mairies utilisent des services publics de l'État
   (geo.api.gouv.fr et l'Annuaire de l'administration). Ils reçoivent le nom de commune recherché, pas votre
   identité.
@@ -123,6 +127,7 @@ Devus Technologies is responsible for your data. Contact: erci.david.anderson@gm
 | Posts: text, photos, town, neighbourhood, first name and phone number you enter | Show them to residents | Until you delete the post or the account |
 | For a town hall: name, job, work e-mail and phone number | Check that the request really comes from the town hall | As long as the account exists. Only the administrator sees them |
 | Reports and blocked people | Moderation and protection of members | As long as the account exists. The reported or blocked person does not know it was you |
+| If you sign in with Google: Google identifier, full name, link to your Google profile picture | Recognise your account. Your Google name is not shown in the app and your Google picture is not copied | As long as the account exists |
 | In-app notifications (for example: a post was removed) | Inform you | As long as the account exists |
 | Technical logs at our host (IP address, date) | Security | A few days, deleted automatically |
 | If the account was suspended: an unreadable fingerprint (hash) of the e-mail address | Stop a suspended account from coming back | Even after the account is deleted |
@@ -151,7 +156,9 @@ orientation…): it would be visible to everyone.
 - **Brevo** (Sendinblue SAS, a French company) sends the sign-in e-mails. It receives your e-mail address and
   the content of the e-mail (your code), only to send it to you.
 - If signing in with Google is offered and you choose it, Google knows that you sign in to Commun'Annonces.
-  We receive only your e-mail address and your name.
+  Google sends us your e-mail address, your full name, the link to your profile picture and the identifier it
+  gives you. We never see your Google password and have access to nothing else (contacts, e-mails, files). You
+  can remove the access at any time in your Google account, in the list of third-party apps.
 - The town search and the contact details of town halls use public services of the French State
   (geo.api.gouv.fr and the Annuaire de l'administration). They receive the name of the town searched for, not
   who you are.
