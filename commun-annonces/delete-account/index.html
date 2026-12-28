@@ -1,0 +1,99 @@
+---
+layout: default
+title: Delete your account / Supprimer votre compte
+description: How to delete your Commun'Annonces account and its data.
+---
+<div class="lang"><button data-set="en" aria-pressed="true">English</button><button data-set="fr" aria-pressed="false">Français</button></div>
+
+<div data-l="en">
+  <h1>Commun'Annonces – Delete your account</h1>
+  <p>Commun'Annonces is published by <strong>Devus Technologies</strong>. You can delete your account, with all its
+  data, at any time. The deletion is immediate and cannot be undone.</p>
+
+  <h2>In the app</h2>
+  <ol>
+    <li>Open Commun'Annonces and go to <strong>Mon compte</strong> (My account).</li>
+    <li>Touch <strong>Supprimer mon compte</strong> (Delete my account), then <strong>Supprimer définitivement</strong>
+    and confirm.</li>
+  </ol>
+
+  <h2>On this page, without the app</h2>
+  <p>Enter the e-mail address of your account below. You receive an e-mail: touch its link, or type its code here.
+  Then confirm the deletion.</p>
+</div>
+
+<div data-l="fr">
+  <h1>Commun'Annonces – Supprimer votre compte</h1>
+  <p>Commun'Annonces est éditée par <strong>Devus Technologies</strong>. Vous pouvez supprimer votre compte, avec
+  toutes ses données, à tout moment. La suppression est immédiate et définitive.</p>
+
+  <h2>Dans l'application</h2>
+  <ol>
+    <li>Ouvrez Commun'Annonces et allez dans <strong>Mon compte</strong>.</li>
+    <li>Touchez <strong>Supprimer mon compte</strong>, puis <strong>Supprimer définitivement</strong> et confirmez.</li>
+  </ol>
+
+  <h2>Sur cette page, sans l'application</h2>
+  <p>Indiquez ci-dessous l'adresse e-mail de votre compte. Vous recevez un e-mail : touchez son lien, ou tapez son
+  code ici. Confirmez ensuite la suppression.</p>
+</div>
+
+<div class="form" id="delete-form">
+  <noscript><p class="note">This form needs JavaScript. / Ce formulaire a besoin de JavaScript.</p></noscript>
+  <div id="s1">
+    <label for="email"><span data-l="en">Your e-mail address</span><span data-l="fr">Votre adresse e-mail</span></label>
+    <input id="email" type="email" autocomplete="email" required>
+    <button id="send" type="button"><span data-l="en">Receive the e-mail</span><span data-l="fr">Recevoir l'e-mail</span></button>
+  </div>
+  <div id="s2" hidden>
+    <p><span data-l="en">E-mail sent. Touch the link it contains, or type the code here.</span><span data-l="fr">E-mail envoyé. Touchez le lien qu'il contient, ou tapez le code ici.</span></p>
+    <label for="code"><span data-l="en">Code received</span><span data-l="fr">Code reçu</span></label>
+    <input id="code" inputmode="numeric" autocomplete="one-time-code">
+    <button id="check" type="button"><span data-l="en">Confirm the code</span><span data-l="fr">Valider le code</span></button>
+  </div>
+  <div id="s3" hidden>
+    <p><span data-l="en">Account:</span><span data-l="fr">Compte :</span> <strong id="who"></strong></p>
+    <button id="del" type="button" class="danger"><span data-l="en">Delete my account for good</span><span data-l="fr">Supprimer définitivement mon compte</span></button>
+  </div>
+  <div id="s4" hidden>
+    <p><strong><span data-l="en">Your account is deleted.</span><span data-l="fr">Votre compte est supprimé.</span></strong></p>
+  </div>
+  <p id="err" role="alert"></p>
+</div>
+
+<div data-l="en">
+  <h2>What is deleted</h2>
+  <ul>
+    <li>Your account: e-mail address and first name.</li>
+    <li>All your posts and their photos.</li>
+    <li>Your reports, the people you blocked, your notifications and any town hall request.</li>
+  </ul>
+  <h2>What is kept</h2>
+  <p>If your account had been suspended, we keep an unreadable fingerprint (hash) of its e-mail address, only to stop
+  it from coming back. Our host, Supabase, may keep technical logs (such as IP addresses) for a few days; they are
+  deleted automatically. What the app saved on your phone (the chosen town, the first name and phone number already
+  typed) is removed when you uninstall it.</p>
+  <p>Cannot sign in any more? Write to <a href="mailto:erci.david.anderson@gmail.com?subject=Commun'Annonces%20-%20account%20deletion">erci.david.anderson@gmail.com</a>
+  from the address of your account, with the subject "Commun'Annonces – account deletion". We delete it within one
+  month and confirm it by e-mail. Details in the <a href="/commun-annonces/privacy/#en">privacy policy</a>.</p>
+</div>
+
+<div data-l="fr">
+  <h2>Ce qui est supprimé</h2>
+  <ul>
+    <li>Votre compte : adresse e-mail et prénom.</li>
+    <li>Toutes vos publications et leurs photos.</li>
+    <li>Vos signalements, les personnes que vous avez bloquées, vos notifications et une éventuelle demande de mairie.</li>
+  </ul>
+  <h2>Ce qui est conservé</h2>
+  <p>Si votre compte avait été suspendu, nous gardons une empreinte illisible (hachage) de son adresse e-mail, uniquement
+  pour empêcher son retour. Notre hébergeur, Supabase, peut garder quelques jours des journaux techniques (comme les
+  adresses IP), effacés automatiquement. Ce que l'application a enregistré sur votre téléphone (la commune choisie, le
+  prénom et le téléphone déjà saisis) est effacé quand vous la désinstallez.</p>
+  <p>Vous ne pouvez plus vous connecter ? Écrivez à <a href="mailto:erci.david.anderson@gmail.com?subject=Commun'Annonces%20-%20suppression%20du%20compte">erci.david.anderson@gmail.com</a>
+  depuis l'adresse de votre compte, avec l'objet « Commun'Annonces – suppression du compte ». Nous le supprimons sous
+  un mois et vous le confirmons par e-mail. Détails dans la
+  <a href="/commun-annonces/privacy/">politique de confidentialité</a>.</p>
+</div>
+
+<script src="/assets/commun-annonces/delete-account.js"></script>

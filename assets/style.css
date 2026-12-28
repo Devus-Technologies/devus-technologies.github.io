@@ -84,6 +84,20 @@ body.js.en .card .links[data-l=en],body.js.fr .card .links[data-l=fr]{display:fl
 .store .badge{margin:4px 0}
 .store .badge img{height:64px}
 
+/* Forms (Commun'Annonces account deletion) */
+.form{max-width:32em;margin:1.5em 0;padding:24px;border:1px solid var(--line);background:var(--surface)}
+.form label{display:block;font-weight:700;margin:0 0 6px}
+.form input{display:block;width:100%;font:inherit;padding:12px;border:2px solid var(--muted);background:var(--bg);color:var(--ink)}
+.form input:focus-visible{border-color:var(--accent)}
+.form button{font:inherit;font-weight:700;line-height:1.4;padding:10px 18px;border:2px solid var(--accent);background:var(--accent);color:var(--on-accent);cursor:pointer;margin-top:14px}
+.form button.danger{--danger:#b3261e;background:var(--danger);border-color:var(--danger);color:#fff}
+.form button:disabled{opacity:.5;cursor:default}
+.form [role=alert]{margin:12px 0 0;color:#b3261e;font-weight:700}
+.form [role=alert]:empty{display:none}
+@media (prefers-color-scheme:dark){.form [role=alert]{color:#ffb4ab}}
+body.js.en .form [data-l=en],body.js.fr .form [data-l=fr]{display:inline}
+[hidden]{display:none!important}
+
 footer{padding-top:20px;padding-bottom:28px;color:var(--muted);font-size:.95rem}
 footer p{margin:0;padding-top:20px;border-top:1px solid var(--line)}
 @media(max-width:860px){.intro{background-image:none,radial-gradient(circle at 18px 18px,rgb(255 255 255/.1) 1.6px,transparent 2.1px)}}
