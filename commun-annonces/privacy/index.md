@@ -6,7 +6,7 @@ lang: fr
 
 <h1 id="fr">Commun'Annonces – Politique de confidentialité</h1>
 
-*Mise à jour : 28/12/2026* — [English version below](#en)
+*Mise à jour : 29/12/2026* — [English version below](#en)
 
 Commun'Annonces (« l'application ») est une application gratuite de vie locale, pour Android, éditée par
 Devus Technologies (« nous »). Contact : erci.david.anderson@gmail.com
@@ -31,11 +31,15 @@ Devus Technologies est responsable de vos données. Contact : erci.david.anderso
 | Adresse e-mail et prénom | Créer et reconnaître votre compte, vous envoyer le code de connexion | Tant que le compte existe. Brevo garde un historique des e-mails envoyés pendant une durée limitée |
 | Publications : texte, photos, commune, quartier, prénom et téléphone que vous indiquez | Les montrer aux habitants | Jusqu'à ce que vous supprimiez la publication ou le compte |
 | Pour une mairie : nom, fonction, e-mail et téléphone professionnels | Vérifier que la demande vient bien de la mairie | Tant que le compte existe. Seul l'administrateur les voit |
-| Signalements et personnes bloquées | Modération et protection des membres | Tant que le compte existe. La personne signalée ou bloquée ne sait pas que c'est vous |
+| Signalements et personnes bloquées | Modération et protection des membres | Tant que le compte existe. Nous ne disons jamais à la personne signalée ou bloquée que c'est vous |
+| Si une publication ou une personne est signalée : copie du texte de la publication et prénom affiché | Examiner le signalement, même si la publication est supprimée entre-temps | Jusqu'à six mois après la décision, même si la publication ou le compte est supprimé |
+| Décisions de modération : date, motif, message, prénom affiché et titre de la publication | Traiter les contestations et tenir compte des manquements répétés | Un an, même si la publication ou le compte est supprimé |
+| Rencontres 18+ : réponse à la vérification de l'âge (18 ans ou plus, ou non) et sa date. Votre date de naissance n'est pas gardée | Réserver la rubrique aux adultes | Tant que le compte existe |
+| Entraide : qui a proposé son aide pour une demande | Permettre à l'auteur de la demande de signaler ou bloquer cette personne. L'auteur voit le prénom | Tant que la demande et le compte existent |
 | Si vous vous connectez avec Google : identifiant Google, nom et prénom, lien vers votre photo de profil Google | Reconnaître votre compte. Votre nom Google n'est pas affiché dans l'application et votre photo Google n'est pas copiée | Tant que le compte existe |
 | Notifications de l'application (par exemple : publication retirée) | Vous prévenir | Tant que le compte existe |
 | Journaux techniques chez notre hébergeur (adresse IP, date) | Sécurité | Quelques jours, effacés automatiquement |
-| Si le compte a été suspendu : empreinte illisible (hachage) de l'adresse e-mail | Empêcher le retour d'un compte suspendu | Même après la suppression du compte |
+| Si le compte a été suspendu : empreinte illisible (hachage) de l'adresse e-mail | Empêcher le retour d'un compte suspendu | Jusqu'à la fin de la suspension, même après la suppression du compte |
 
 Ce qui ne quitte pas votre téléphone : la commune choisie, et le prénom et le téléphone que vous avez
 déjà saisis, pour remplir plus vite votre prochaine publication. Ces informations sont effacées quand vous
@@ -79,7 +83,8 @@ demande d'un juge).
 Vous pouvez supprimer une publication à tout moment. Quand vous supprimez votre compte (dans
 l'application : « Mon compte », puis « Supprimer mon compte », ou [sur ce site](/commun-annonces/delete-account/)),
 votre compte, vos publications, vos photos, vos signalements, vos blocages et vos notifications sont effacés
-tout de suite. Seule exception : l'empreinte illisible de l'adresse e-mail d'un compte suspendu.
+tout de suite. Trois exceptions : la copie du texte et du prénom en cas de signalement, gardée jusqu'à six mois
+après la décision, les décisions de modération, gardées un an, et l'empreinte illisible de l'adresse e-mail d'un compte suspendu.
 
 ## Âge
 
@@ -100,7 +105,7 @@ vous prévenons dans l'application.
 
 <h1 id="en">Commun'Annonces – Privacy policy</h1>
 
-*Last updated: 28/12/2026* — [Version française plus haut](#fr)
+*Last updated: 29/12/2026* — [Version française plus haut](#fr)
 
 Commun'Annonces ("the app") is a free app for local life in French towns, for Android, published by
 Devus Technologies ("we"). Contact: erci.david.anderson@gmail.com. The app is in French; this translation is
@@ -126,11 +131,15 @@ Devus Technologies is responsible for your data. Contact: erci.david.anderson@gm
 | E-mail address and first name | Create and recognise your account, send you the sign-in code | As long as the account exists. Brevo keeps a log of sent e-mails for a limited time |
 | Posts: text, photos, town, neighbourhood, first name and phone number you enter | Show them to residents | Until you delete the post or the account |
 | For a town hall: name, job, work e-mail and phone number | Check that the request really comes from the town hall | As long as the account exists. Only the administrator sees them |
-| Reports and blocked people | Moderation and protection of members | As long as the account exists. The reported or blocked person does not know it was you |
+| Reports and blocked people | Moderation and protection of members | As long as the account exists. We never tell the reported or blocked person that it was you |
+| If a post or a person is reported: a copy of the post's text and the displayed first name | Review the report, even if the post is deleted in the meantime | Up to six months after the decision, even if the post or the account is deleted |
+| Moderation decisions: date, reason, message, displayed first name and title of the post | Handle appeals and take repeated breaches into account | One year, even if the post or the account is deleted |
+| Rencontres 18+: result of the age check (18 or over, or not) and its date. Your date of birth is not kept | Keep the section for adults only | As long as the account exists |
+| Mutual help: who offered to help with a request | Let the author of the request report or block that person. The author sees the first name | As long as the request and the account exist |
 | If you sign in with Google: Google identifier, full name, link to your Google profile picture | Recognise your account. Your Google name is not shown in the app and your Google picture is not copied | As long as the account exists |
 | In-app notifications (for example: a post was removed) | Inform you | As long as the account exists |
 | Technical logs at our host (IP address, date) | Security | A few days, deleted automatically |
-| If the account was suspended: an unreadable fingerprint (hash) of the e-mail address | Stop a suspended account from coming back | Even after the account is deleted |
+| If the account was suspended: an unreadable fingerprint (hash) of the e-mail address | Stop a suspended account from coming back | Until the suspension ends, even after the account is deleted |
 
 What stays on your phone: the town you chose, and the first name and phone number you already typed, to
 fill in your next post faster. They are removed when you uninstall the app.
@@ -169,8 +178,9 @@ We give your data to no one else, unless the law requires it (for example, at th
 
 You can delete a post at any time. When you delete your account (in the app: "Mon compte", then "Supprimer
 mon compte", or [on this website](/commun-annonces/delete-account/)), your account, posts, photos, reports,
-blocks and notifications are deleted at once. The only exception is the unreadable fingerprint of the e-mail
-address of a suspended account.
+blocks and notifications are deleted at once. There are three exceptions: the copy of the text and first name kept
+after a report, for up to six months after the decision, the moderation decisions, kept for one year, and the unreadable fingerprint of the e-mail address of a
+suspended account.
 
 ## Age
 
