@@ -34,7 +34,7 @@ Devus Technologies est responsable de vos données. Contact : erci.david.anderso
 | Signalements et personnes bloquées | Modération et protection des membres | Tant que le compte existe. Nous ne disons jamais à la personne signalée ou bloquée que c'est vous |
 | Si une publication ou une personne est signalée : copie du texte de la publication et prénom affiché | Examiner le signalement, même si la publication est supprimée entre-temps | Jusqu'à six mois après la décision, même si la publication ou le compte est supprimé |
 | Décisions de modération : date, motif, message, prénom affiché et titre de la publication | Traiter les contestations et tenir compte des manquements répétés | Un an, même si la publication ou le compte est supprimé |
-| Rencontres 18+ : réponse à la vérification de l'âge (18 ans ou plus, ou non) et sa date. Votre date de naissance n'est pas gardée | Réserver la rubrique aux adultes | Tant que le compte existe |
+| Rencontres : réponse à la vérification de l'âge (18 ans ou plus, ou non) et sa date. Votre date de naissance n'est pas gardée | Réserver la rubrique aux adultes | Tant que le compte existe |
 | Entraide : qui a proposé son aide pour une demande | Permettre à l'auteur de la demande de signaler ou bloquer cette personne. L'auteur voit le prénom | Tant que la demande et le compte existent |
 | Si vous vous connectez avec Google : identifiant Google, nom et prénom, lien vers votre photo de profil Google | Reconnaître votre compte. Votre nom Google n'est pas affiché dans l'application et votre photo Google n'est pas copiée | Tant que le compte existe |
 | Notifications de l'application (par exemple : publication retirée) | Vous prévenir | Tant que le compte existe |
@@ -49,7 +49,7 @@ Nous ne demandons jamais votre position GPS, vos contacts ni d'autres données d
 informations de lieu cachées dans les photos sont retirées avant l'envoi. L'application utilise l'appareil
 photo ou vos photos seulement quand vous ajoutez une photo à une publication.
 
-Dans la rubrique « Rencontres 18+ », évitez d'écrire des informations sensibles (santé, religion,
+Dans la rubrique « Rencontres », évitez d'écrire des informations sensibles (santé, religion,
 orientation sexuelle…) : elles seraient visibles par tous.
 
 ## Pourquoi (bases légales)
@@ -88,7 +88,7 @@ après la décision, les décisions de modération, gardées un an, et l'emprein
 
 ## Âge
 
-Il faut avoir 15 ans ou plus pour publier, et 18 ans ou plus pour la rubrique « Rencontres 18+ ».
+Il faut avoir 15 ans ou plus pour publier, et 18 ans ou plus pour la rubrique « Rencontres ».
 
 ## Vos droits
 
@@ -134,7 +134,7 @@ Devus Technologies is responsible for your data. Contact: erci.david.anderson@gm
 | Reports and blocked people | Moderation and protection of members | As long as the account exists. We never tell the reported or blocked person that it was you |
 | If a post or a person is reported: a copy of the post's text and the displayed first name | Review the report, even if the post is deleted in the meantime | Up to six months after the decision, even if the post or the account is deleted |
 | Moderation decisions: date, reason, message, displayed first name and title of the post | Handle appeals and take repeated breaches into account | One year, even if the post or the account is deleted |
-| Rencontres 18+: result of the age check (18 or over, or not) and its date. Your date of birth is not kept | Keep the section for adults only | As long as the account exists |
+| Rencontres: result of the age check (18 or over, or not) and its date. Your date of birth is not kept | Keep the section for adults only | As long as the account exists |
 | Mutual help: who offered to help with a request | Let the author of the request report or block that person. The author sees the first name | As long as the request and the account exist |
 | If you sign in with Google: Google identifier, full name, link to your Google profile picture | Recognise your account. Your Google name is not shown in the app and your Google picture is not copied | As long as the account exists |
 | In-app notifications (for example: a post was removed) | Inform you | As long as the account exists |
@@ -148,7 +148,7 @@ We never ask for your GPS position, your contacts or other data from your phone.
 photos is removed before they are sent. The app uses the camera or your photos only when you add a photo to a
 post.
 
-In the "Rencontres 18+" (dating) section, avoid writing sensitive information (health, religion, sexual
+In the "Rencontres" (dating) section, avoid writing sensitive information (health, religion, sexual
 orientation…): it would be visible to everyone.
 
 ## Why (legal bases)
@@ -184,7 +184,7 @@ suspended account.
 
 ## Age
 
-You must be 15 or older to post, and 18 or older for the "Rencontres 18+" section.
+You must be 15 or older to post, and 18 or older for the "Rencontres" section.
 
 ## Your rights
 
